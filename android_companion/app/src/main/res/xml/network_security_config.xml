@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Block plain HTTP everywhere by default.
+  Allow cleartext HTTP ONLY to your local PC on the LAN.
+  If your PC's DHCP IP changes from 192.168.0.127, update the <domain> below
+  (or give your PC a static/reserved IP in your router).
+  AlarmHttpClient also enforces private IPv4 checks in code.
+-->
+<network-security-config>
+    <base-config cleartextTrafficPermitted="false" />
+    <domain-config cleartextTrafficPermitted="true">
+        <domain includeSubdomains="false">192.168.0.127</domain>
+        <domain includeSubdomains="false">127.0.0.1</domain>
+        <domain includeSubdomains="false">localhost</domain>
+    </domain-config>
+</network-security-config>
