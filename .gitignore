@@ -1,0 +1,23 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+
+# Secrets & local config (never commit tokens or credentials)
+.env
+*.token
+*session*.json
+*secret*
+
+# IDE / OS
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store

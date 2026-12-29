@@ -1,0 +1,4 @@
+# Pinned dependencies for Phase 1 probe (tools/probe.py) only.
+# Target environment: Windows 10/11, Python 3.11
+python-miio==0.5.12
+yeelight==0.7.17
